@@ -1,1 +1,11 @@
 
+{
+  "name": "Pluto Emby 图标库",
+  "description": "个人 Emby 图标收藏",
+  "icons": [
+    {
+      "name": "NON",
+      "url": "https://raw.githubusercontent.com/pluto925/MyEmbyIcon/main/icons/non.png"
+    }
+  ]
+}
