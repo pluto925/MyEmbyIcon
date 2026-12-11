@@ -3,12 +3,12 @@
   "description": "个人 Emby 图标收藏，包含不同主题的图标",
   "icons": [
     {
-      "name": "NON-light",
-      "url": "https://raw.githubusercontent.com/pluto925/MyEmbyIcon/main/icons/non.png"
+      "name": "NON-Dark",
+      "url": "https://raw.githubusercontent.com/pluto925/MyEmbyIcon/main/icons/non-Dark.png"
     },
     {
-      "name": "NON-Dark",
-      "url": "https://raw.githubusercontent.com/pluto925/MyEmbyIcon/main/icons/non-2.png"
+      "name": "NON-Light",
+      "url": "https://raw.githubusercontent.com/pluto925/MyEmbyIcon/main/icons/non-Light.png"
     }
   ]
 }
